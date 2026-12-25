@@ -119,16 +119,16 @@ const proofCards = [
 ];
 
 const proofChips = [
-  "5 mapped assets",
-  "29 control checks",
-  "5 threat families",
+  "6 mapped assets",
+  "5 open findings",
+  "4 threat families",
 ];
 
 const sampleChecklist = [
   "Mapped assets and control paths",
   "Relevant incident patterns and risk summary",
-  "Evidence status and missing controls",
-  "Verification coverage",
+  "Evidence observed and evidence still needed",
+  "Who can pause, and what can’t be paused",
   "Findings, severity, and next actions",
   "Executive summary for stakeholders",
 ];
@@ -834,10 +834,10 @@ export default async function DefensePage() {
                 className="mt-5 block overflow-hidden rounded-3xl border border-white/10 bg-[#080512] p-3 transition hover:border-[#d9b15a]/45 focus:outline-none focus:ring-2 focus:ring-[#f1d18a] focus:ring-offset-2 focus:ring-offset-[#120c24]"
               >
                 <Image
-                  src="/review-preview.png"
+                  src="/larkspur-review-preview.png"
                   alt="Sample Pre-Launch Defense Review preview"
-                  width={500}
-                  height={625}
+                  width={1000}
+                  height={1250}
                   sizes="(min-width: 1024px) 50vw, 100vw"
                   className="h-auto w-full rounded-2xl object-cover"
                 />
@@ -845,10 +845,10 @@ export default async function DefensePage() {
             </div>
             <div>
               <p className="leading-8 text-[#d8d0e8]">
-                This sample is a demo report using Sagitta Protocol testnet
-                deployment. It shows report structure, authority mapping,
-                evidence status, and next actions. It is not a verified client
-                result.
+                This sample covers Larkspur Protocol, a fictional protocol we
+                invented. It shows what a review tells you: what can’t be
+                paused, who can pause the rest and how fast, and what can be
+                shut off around it. It is not a client result.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
                 {proofChips.map((chip) => (
